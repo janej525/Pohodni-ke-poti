@@ -1,1 +1,137 @@
+/* Oblikovni žetoni: barve, pisave in razmiki */
+:root {
+  --barva-primarna: #1f5f4a;
+  --barva-primarna-temna: #174a3a;
+  --barva-primarna-svetla: #e3f1ea;
+  --barva-poudarek: #d9822b;
+  --barva-poudarek-temna: #b56a1c;
+  --barva-ozadje: #f7f4ec;
+  --barva-povrsina: #ffffff;
+  --barva-besedilo: #1d2a25;
+  --barva-besedilo-bledo: #55645d;
+  --barva-obroba: #d6d9cf;
+  --barva-napaka: #b3261e;
+  --barva-napaka-ozadje: #fbe9e7;
+  --barva-fokus: #0b57d0;
 
+  --pisava-besedilo: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --pisava-naslov: Georgia, 'Times New Roman', serif;
+
+  --razmik-xs: 0.25rem;
+  --razmik-s: 0.5rem;
+  --razmik-m: 1rem;
+  --razmik-l: 1.5rem;
+  --razmik-xl: 2.5rem;
+  --razmik-xxl: 4rem;
+
+  --polmer: 10px;
+  --senca: 0 2px 10px rgba(29, 42, 37, 0.08);
+  --senca-povecana: 0 8px 24px rgba(29, 42, 37, 0.16);
+  --prehod: 0.2s ease;
+  --sirina-vsebine: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--pisava-besedilo);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--barva-besedilo);
+  background: var(--barva-ozadje);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--pisava-naslov);
+  line-height: 1.2;
+  margin: 0 0 var(--razmik-m);
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+}
+
+h2 {
+  font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+}
+
+p {
+  margin: 0 0 var(--razmik-m);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--barva-primarna);
+  text-underline-offset: 3px;
+  transition: color var(--prehod);
+}
+
+a:hover {
+  color: var(--barva-poudarek-temna);
+}
+
+:focus-visible {
+  outline: 3px solid var(--barva-fokus);
+  outline-offset: 2px;
+}
+
+.vsebina {
+  width: 100%;
+  max-width: var(--sirina-vsebine);
+  margin: 0 auto;
+  padding: 0 var(--razmik-m);
+}
+
+.skrito-vizualno {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.povezava-preskoka {
+  position: absolute;
+  left: var(--razmik-m);
+  top: -4rem;
+  padding: var(--razmik-s) var(--razmik-m);
+  background: var(--barva-primarna);
+  color: #fff;
+  border-radius: var(--polmer);
+  z-index: 100;
+  transition: top var(--prehod);
+}
+
+.povezava-preskoka:focus {
+  top: var(--razmik-s);
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .vsebina {
+    padding: 0 var(--razmik-l);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
