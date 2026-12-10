@@ -1,0 +1,31 @@
+.iskalna-vrstica {
+  display: grid;
+  gap: 0 var(--razmik-m);
+  grid-template-columns: 1fr;
+  padding: var(--razmik-m);
+  margin-bottom: var(--razmik-l);
+  background: var(--barva-povrsina);
+  border: 1px solid var(--barva-obroba);
+  border-radius: var(--polmer);
+}
+
+.iskalna-vrstica__gumb {
+  align-self: start;
+  padding-top: 1.7rem;
+}
+
+.iskalna-vrstica__gumb .gumb {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .iskalna-vrstica {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .iskalna-vrstica {
+    grid-template-columns: 2fr 1fr 1fr auto;
+  }
+}

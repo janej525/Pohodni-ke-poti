@@ -1,0 +1,57 @@
+.polje {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--razmik-s);
+}
+
+.polje__oznaka {
+  margin-bottom: var(--razmik-xs);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.polje__vnos {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  color: inherit;
+  background: var(--barva-povrsina);
+  border: 2px solid var(--barva-obroba);
+  border-radius: var(--polmer);
+  transition: border-color var(--prehod), box-shadow var(--prehod);
+}
+
+.polje__vnos:hover {
+  border-color: var(--barva-primarna);
+}
+
+.polje__vnos:focus-visible {
+  outline: none;
+  border-color: var(--barva-fokus);
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.25);
+}
+
+.polje__vnos--napaka {
+  border-color: var(--barva-napaka);
+  background: var(--barva-napaka-ozadje);
+}
+
+textarea.polje__vnos {
+  resize: vertical;
+}
+
+.polje__pomoc {
+  margin: var(--razmik-xs) 0 0;
+  font-size: 0.85rem;
+  color: var(--barva-besedilo-bledo);
+}
+
+/* Prostor za napako je vedno rezerviran, da se obrazec ob napaki ne premika */
+.polje__napaka {
+  min-height: 1.4rem;
+  margin: var(--razmik-xs) 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--barva-napaka);
+}

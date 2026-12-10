@@ -1,0 +1,11 @@
+.prazen-seznam {
+  padding: var(--razmik-xl) var(--razmik-m);
+  text-align: center;
+  background: var(--barva-povrsina);
+  border: 2px dashed var(--barva-obroba);
+  border-radius: var(--polmer);
+}
+
+.prazen-seznam__naslov {
+  font-size: 1.3rem;
+}

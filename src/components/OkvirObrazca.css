@@ -1,0 +1,24 @@
+.okvir-obrazca {
+  width: 100%;
+  max-width: 560px;
+  margin: var(--razmik-l) auto;
+  padding: var(--razmik-l);
+  background: var(--barva-povrsina);
+  border: 1px solid var(--barva-obroba);
+  border-radius: var(--polmer);
+  box-shadow: var(--senca);
+}
+
+.okvir-obrazca__naslov {
+  font-size: 1.8rem;
+}
+
+.okvir-obrazca__uvod {
+  color: var(--barva-besedilo-bledo);
+}
+
+@media (min-width: 768px) {
+  .okvir-obrazca {
+    padding: var(--razmik-xl);
+  }
+}

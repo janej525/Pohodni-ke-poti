@@ -1,0 +1,67 @@
+.gumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--razmik-s);
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: var(--polmer);
+  cursor: pointer;
+  transition: background-color var(--prehod), color var(--prehod), border-color var(--prehod),
+    transform var(--prehod), box-shadow var(--prehod);
+}
+
+.gumb:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--senca);
+}
+
+.gumb:active {
+  transform: translateY(0);
+}
+
+.gumb:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.gumb--polno {
+  width: 100%;
+}
+
+.gumb--primarni {
+  background: var(--barva-primarna);
+  color: #fff;
+}
+
+.gumb--primarni:hover {
+  background: var(--barva-primarna-temna);
+  color: #fff;
+}
+
+.gumb--poudarek {
+  background: var(--barva-poudarek);
+  color: #1d1305;
+}
+
+.gumb--poudarek:hover {
+  background: var(--barva-poudarek-temna);
+  color: #fff;
+}
+
+.gumb--obrobni {
+  background: transparent;
+  color: var(--barva-primarna);
+  border-color: var(--barva-primarna);
+}
+
+.gumb--obrobni:hover {
+  background: var(--barva-primarna-svetla);
+  color: var(--barva-primarna-temna);
+}

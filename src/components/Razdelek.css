@@ -1,0 +1,18 @@
+.razdelek {
+  padding: var(--razmik-xl) 0;
+}
+
+.razdelek--ozadje {
+  background: var(--barva-primarna-svetla);
+}
+
+.razdelek__podnaslov {
+  max-width: 60ch;
+  color: var(--barva-besedilo-bledo);
+}
+
+@media (min-width: 1280px) {
+  .razdelek {
+    padding: var(--razmik-xxl) 0;
+  }
+}

@@ -1,0 +1,22 @@
+.statistika {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: var(--razmik-m);
+  text-align: center;
+  background: var(--barva-povrsina);
+  border: 1px solid var(--barva-obroba);
+  border-radius: var(--polmer);
+}
+
+.statistika__vrednost {
+  margin: 0;
+  font-family: var(--pisava-naslov);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--barva-primarna);
+}
+
+.statistika__oznaka {
+  font-size: 0.85rem;
+  color: var(--barva-besedilo-bledo);
+}
