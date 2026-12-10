@@ -1,0 +1,80 @@
+.hero {
+  padding: var(--razmik-xl) 0;
+  color: #fff;
+  background: linear-gradient(135deg, var(--barva-primarna-temna), var(--barva-primarna) 60%, #2f7d63);
+}
+
+.hero__vsebina {
+  max-width: var(--sirina-vsebine);
+}
+
+.hero__naslov {
+  max-width: 18ch;
+}
+
+.hero__opis {
+  max-width: 55ch;
+  font-size: 1.1rem;
+}
+
+.hero__gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--razmik-s);
+  margin-top: var(--razmik-l);
+}
+
+.hero .gumb--obrobni {
+  color: #fff;
+  border-color: #fff;
+}
+
+.hero .gumb--obrobni:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.hero :focus-visible {
+  outline-color: #fff;
+}
+
+.domov__statistika {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-m);
+  margin: 0;
+}
+
+.domov__mreza {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-l);
+}
+
+.domov__koraki {
+  display: grid;
+  gap: var(--razmik-m);
+  margin: 0;
+  padding-left: 1.2rem;
+  max-width: 60ch;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: var(--razmik-xxl) 0;
+  }
+
+  .domov__statistika {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .domov__mreza {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .domov__mreza {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

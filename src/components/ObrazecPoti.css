@@ -1,0 +1,18 @@
+.obrazec-poti__mreza {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 var(--razmik-m);
+}
+
+.obrazec-poti__gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--razmik-s);
+  margin-top: var(--razmik-s);
+}
+
+@media (min-width: 768px) {
+  .obrazec-poti__mreza {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
