@@ -1,0 +1,50 @@
+.podrobnosti__drobtinice {
+  margin-bottom: var(--razmik-m);
+}
+
+.podrobnosti {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-l);
+}
+
+.podrobnosti__slika {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--polmer);
+  box-shadow: var(--senca);
+}
+
+.podrobnosti__oznake {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--razmik-s);
+  margin-bottom: var(--razmik-s);
+}
+
+.podrobnosti__statistika {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-s);
+  margin: var(--razmik-l) 0;
+}
+
+.podrobnosti__gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--razmik-s);
+}
+
+@media (min-width: 768px) {
+  .podrobnosti__statistika {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .podrobnosti {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: start;
+  }
+}

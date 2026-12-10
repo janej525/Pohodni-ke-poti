@@ -1,0 +1,35 @@
+.poti__glava {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--razmik-m);
+  margin-bottom: var(--razmik-m);
+}
+
+.poti__glava h1 {
+  margin: 0;
+}
+
+.poti__stevilo {
+  font-weight: 600;
+  color: var(--barva-besedilo-bledo);
+}
+
+.poti__mreza {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-l);
+}
+
+@media (min-width: 768px) {
+  .poti__mreza {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .poti__mreza {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
