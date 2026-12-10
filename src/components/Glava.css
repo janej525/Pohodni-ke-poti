@@ -1,0 +1,156 @@
+.glava {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--barva-primarna);
+  color: #fff;
+  box-shadow: var(--senca);
+}
+
+.glava__vrstica {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.glava__logo {
+  font-family: var(--pisava-naslov);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.glava__logo:hover {
+  color: #ffd9a8;
+}
+
+.glava :focus-visible {
+  outline-color: #fff;
+}
+
+/* Hamburger gumb (viden samo na telefonu) */
+.glava__meni-gumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--polmer);
+  cursor: pointer;
+  transition: background-color var(--prehod), border-color var(--prehod);
+}
+
+.glava__meni-gumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #fff;
+}
+
+.glava__hamburger,
+.glava__hamburger::before,
+.glava__hamburger::after {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform var(--prehod), background-color var(--prehod);
+}
+
+.glava__hamburger {
+  position: relative;
+}
+
+.glava__hamburger::before,
+.glava__hamburger::after {
+  content: '';
+  position: absolute;
+  left: 0;
+}
+
+.glava__hamburger::before {
+  top: -6px;
+}
+
+.glava__hamburger::after {
+  top: 6px;
+}
+
+.glava__hamburger--odprt {
+  background: transparent;
+}
+
+.glava__hamburger--odprt::before {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.glava__hamburger--odprt::after {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* Navigacija: na telefonu skrita, odpre se z gumbom */
+.glava__nav {
+  display: none;
+  flex-basis: 100%;
+  padding-bottom: var(--razmik-m);
+}
+
+.glava__nav--odprt {
+  display: block;
+}
+
+.glava__seznam {
+  display: flex;
+  flex-direction: column;
+  gap: var(--razmik-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.glava__povezava {
+  display: block;
+  padding: 0.65rem 0.9rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: var(--polmer);
+  transition: background-color var(--prehod), color var(--prehod);
+}
+
+.glava__povezava:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.glava__povezava.active {
+  background: #fff;
+  color: var(--barva-primarna-temna);
+}
+
+@media (min-width: 768px) {
+  .glava__meni-gumb {
+    display: none;
+  }
+
+  .glava__nav {
+    display: block;
+    flex-basis: auto;
+    padding-bottom: 0;
+  }
+
+  .glava__seznam {
+    flex-direction: row;
+    gap: var(--razmik-xs);
+  }
+
+  .glava__povezava {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.95rem;
+  }
+}

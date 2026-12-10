@@ -1,0 +1,45 @@
+.noga {
+  margin-top: auto;
+  padding: var(--razmik-l) 0;
+  background: var(--barva-besedilo);
+  color: #e8ece9;
+}
+
+.noga__vsebina {
+  display: flex;
+  flex-direction: column;
+  gap: var(--razmik-m);
+}
+
+.noga__besedilo {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.noga__seznam {
+  display: flex;
+  gap: var(--razmik-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.noga a {
+  color: #ffd9a8;
+}
+
+.noga a:hover {
+  color: #fff;
+}
+
+.noga :focus-visible {
+  outline-color: #fff;
+}
+
+@media (min-width: 768px) {
+  .noga__vsebina {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
